@@ -16,7 +16,7 @@ Point it at a database; it returns scored findings, explanations and fix cards t
 ![llm](https://img.shields.io/badge/LLM-Gemini%202.5%20Flash%20(default)-4285f4)
 ![status](https://img.shields.io/badge/status-final--year%20project-d95f02)
 
-[Frontend repo (Angular)](https://github.com/Malekhalifa/PFE-Project-Frontend-Angular) &nbsp;·&nbsp; [How it works](#how-it-works) &nbsp;·&nbsp; [The agents](#the-agents) &nbsp;·&nbsp; [API](#api) &nbsp;·&nbsp; [Get started](#get-started) &nbsp;·&nbsp; [Reference](#reference)
+[Frontend repo (Angular)](https://github.com/Malekhalifa/QualityLab-UI) &nbsp;·&nbsp; [How it works](#how-it-works) &nbsp;·&nbsp; [The agents](#the-agents) &nbsp;·&nbsp; [API](#api) &nbsp;·&nbsp; [Get started](#get-started) &nbsp;·&nbsp; [Reference](#reference)
 
 </div>
 
@@ -40,7 +40,7 @@ and a reviewable fix plan. The 88 run reports stored in [`reports/`](reports/) c
 averaged about 6.4 minutes, and the Data Fix Planner was the longest step (about 3 minutes on average).
 
 QualityLab is two repositories. **This one is the backend.** The Angular single-page app lives in
-[PFE-Project-Frontend-Angular](https://github.com/Malekhalifa/PFE-Project-Frontend-Angular).
+[QualityLab-UI](https://github.com/Malekhalifa/QualityLab-UI).
 
 <p align="center">
   <img src="docs/img/pipeline.png" alt="Pipeline progress screen: Schema and Profiler done, Statistical, Structural and Relational validators running in parallel, Reducer, Fix Planner and Verifier waiting" width="900">
@@ -303,7 +303,7 @@ python agents/agent_os.py                                            # optional:
 
 `runserver` serves HTTP only; the frontend then falls back to polling. For WebSocket status pushes, serve
 `config.asgi:application` with an ASGI server such as Daphne (`daphne -p 8000 config.asgi:application`).
-Then start the [frontend](https://github.com/Malekhalifa/PFE-Project-Frontend-Angular), which expects the API on
+Then start the [frontend](https://github.com/Malekhalifa/QualityLab-UI), which expects the API on
 `http://localhost:8000/api`. Use `localhost` everywhere: mixing it with `127.0.0.1` breaks the cookies.
 
 ```text
